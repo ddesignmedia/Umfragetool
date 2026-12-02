@@ -112,3 +112,7 @@ Das Umfragetool benötigt keine Datenbank-Installation (kein MySQL/MariaDB nöti
 ## 📄 Lizenz
 
 Dieses Projekt ist unter der [MIT-Lizenz](LICENSE) lizenziert – freie Nutzung für Schulen, Lehrkräfte, Hochschulen und Bildungsreinrichtungen.
+
+## Hinweis
+
+Dieses Projekt wurde mit Unterstützung von KI erstellt. Der Quellcode ist vollständig einsehbar; die Nutzung erfolgt auf eigene Verantwortung und ohne Gewährleistung im Rahmen der jeweiligen Lizenz.
